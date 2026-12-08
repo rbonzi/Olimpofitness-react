@@ -3,7 +3,7 @@ export async function reservasApi(ruta, metodo = 'GET') {
   const token = sessionStorage.getItem('tokenOlimpo');
   
   // Agregamos la URL absoluta hacia el puerto 8083
-  const respuesta = await fetch('http://localhost:8083/api/reservas' + ruta, {
+  const respuesta = await fetch('/api/reservas' + ruta, {
     method: metodo,
     headers: token ? { Authorization: 'Bearer ' + token } : {}
   });

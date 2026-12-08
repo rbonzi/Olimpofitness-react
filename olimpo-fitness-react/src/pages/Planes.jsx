@@ -8,7 +8,7 @@ export default function Planes() {
   const [error, setError] = useState(null);
 
   // Asegúrate de que el puerto coincida con el de tu microservicio-planes (8080 u 8081)
-  const API_URL = 'http://localhost:8080/api/planes';
+  const API_URL = '/api/planes';
 
   useEffect(() => {
     const obtenerPlanes = async () => {

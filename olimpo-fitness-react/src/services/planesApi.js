@@ -1,4 +1,4 @@
-const PLANES_URL = 'http://localhost:8080/api/planes'; // <-- Verifica que sea el puerto de microservicio-planes
+const PLANES_URL = '/api/planes'; // <-- Verifica que sea el puerto de microservicio-planes
 
 export const planesApi = {
   async listarPlanes() {
